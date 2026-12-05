@@ -186,3 +186,13 @@ footer.site {
 .reader.theme-hour  { --accent: #6fd3b0; --accent-2: #f0855a; --bg: #0b0a1a; --panel: #15132b; --line: #2a2748; }
 .reader.theme-hour .story .log { color: #d9b866; border-left-color: #d9b866; }
 .tip { text-align: center; font-family: var(--mono); font-size: .72rem; color: var(--muted); margin: 0 0 3rem; }
+
+/* ---------- print / PDF ---------- */
+@media print {
+  body, .reader { background: #fff !important; color: #111 !important; }
+  .topbar, .listen, .dlrow, .pager, .tip, .resume, .toc { display: none !important; }
+  .story { font-size: 12pt; line-height: 1.6; }
+  .story h1.title, .story h2, .story h3, .story em { color: #111 !important; }
+  .story .log, .story .chapnum, .kicker, .the-end { color: #444 !important; border-left-color: #999 !important; }
+  .story p { orphans: 3; widows: 3; }
+}
