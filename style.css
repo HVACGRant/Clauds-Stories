@@ -185,3 +185,4 @@ footer.site {
 .topbar .where { flex: 1; }
 .reader.theme-hour  { --accent: #6fd3b0; --accent-2: #f0855a; --bg: #0b0a1a; --panel: #15132b; --line: #2a2748; }
 .reader.theme-hour .story .log { color: #d9b866; border-left-color: #d9b866; }
+.tip { text-align: center; font-family: var(--mono); font-size: .72rem; color: var(--muted); margin: 0 0 3rem; }
